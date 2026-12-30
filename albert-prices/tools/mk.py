@@ -55,7 +55,7 @@ for _a in _dd['art']:
         for _s,_v in _F.items():
             _std=_dd['std'][_f].get(_key(_s),{})
             for _fr in _std:
-                if _fr not in _v and not (_f=='canvas' and _fr=='rolled'):_v[_fr]=0;_filled+=1
+                if _fr not in _v and not (_f=='canvas' and _fr=='rolled'):_v[_fr]=0;_filled+=1;_a.setdefault('fl',[]).append(f'{_f}|{_s}|{_fr}')
         for _s in [s for s,v in _F.items() if not v]:del _F[_s]
         if not _F:del _a['f'][_f]
 print('standard prices filled',_filled)

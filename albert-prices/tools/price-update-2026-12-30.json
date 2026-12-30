@@ -1,0 +1,9889 @@
+{
+ "changed": [
+  [
+   "A Moment of Silence",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "A Moment of Silence",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "A Noble Peacock",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "A Noble Peacock",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "A Noble Peacock",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "A Noble Peacock",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "A Noble Peacock",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "A Noble Peacock",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "A Noble Peacock",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "A Noble Peacock",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "A Noble Peacock",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Above and Within",
+   "emb",
+   "40x20",
+   "rolled",
+   538.0,
+   759.0
+  ],
+  [
+   "Above and Within",
+   "emb",
+   "60x30",
+   "rolled",
+   659.0,
+   929.0
+  ],
+  [
+   "Above and Within",
+   "emb",
+   "70x35",
+   "rolled",
+   879.0,
+   1229.0
+  ],
+  [
+   "Above and Within",
+   "emb",
+   "80x40",
+   "rolled",
+   978.0,
+   1429.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "After Nova - Smile Forever",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Am Yisrael Chai - Earth",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Am Yisrael Chai - Tree Of Life",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "An Elephant Blows",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "An Elephant Blows",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "An Elephant Blows",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "An Elephant Blows",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "An Elephant Blows",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Beauty",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Blue Dream",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Breaking the Limits",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Bursting Power",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Butterfly / Elephant",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Calm Sunset",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Chanuka - Hanukkah",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Chanuka - Hanukkah",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Chanuka - Hanukkah",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Circle OF Life",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Circle OF Life",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Circle OF Life",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Circle OF Life",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Circle OF Life",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Circle OF Life",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Circle OF Life",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Circle OF Life",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Circle OF Life",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Circle Of Life - Hurricane",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Circle Of Life - Hurricane",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Circle Of Life - Hurricane",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Circle Of Life - Hurricane",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Circle Of Life - Hurricane",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Circle Of Life - Hurricane",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Circle Of Life - Hurricane",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Circle Of Life - Hurricane",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Circle Of Life - Hurricane",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Circle Of Life -Tornado",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Circle Of Life -Tornado",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Circle Of Life -Tornado",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Circle Of Life -Tornado",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Circle Of Life -Tornado",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Circle Of Life -Tornado",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Circle Of Life -Tornado",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Circle Of Life -Tornado",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Circle Of Life -Tornado",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Colorful Wings",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Colorful Wings",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Colorful Wings",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Colorful Wings",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Colorful Wings",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Colors of Protection",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Colors of Protection",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Colors of Protection",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Colors of Protection",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Colors of Protection",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Colors of Protection",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Colors of Protection",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Colors of Protection",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Colors of Protection",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Connections",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Connections",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Connections",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Connections",
+   "canvas",
+   "24x18",
+   "stretch",
+   189.0,
+   199.0
+  ],
+  [
+   "Connections",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Connections",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Connections",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Dance Among The Waves",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Dance Among The Waves",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Dance Among The Waves",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Dance Among The Waves",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Dance Among The Waves",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Dancing with Color",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Deer In The Forest",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Elegance in Motion",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Everlasting Love",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Everlasting Love",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Everlasting Love",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Everlasting Love",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Everlasting Love",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Everlasting Love",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Everlasting Love",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Everlasting Love",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Everlasting Love",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Exact Geometry - Precise, Colorful, Refined Design",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Exploded Head",
+   "emb",
+   "40x20",
+   "rolled",
+   538.0,
+   759.0
+  ],
+  [
+   "Exploded Head",
+   "emb",
+   "60x30",
+   "rolled",
+   659.0,
+   929.0
+  ],
+  [
+   "Exploded Head",
+   "emb",
+   "70x35",
+   "rolled",
+   879.0,
+   1229.0
+  ],
+  [
+   "Exploded Head",
+   "emb",
+   "80x40",
+   "rolled",
+   978.0,
+   1429.0
+  ],
+  [
+   "Explosive Power",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Explosive Power",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Explosive Power",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Explosive Power",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Explosive Power",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Explosive Power",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Explosive Power",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Explosive Power",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Explosive Power",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Family Stride",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Fiery Elegance",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Fiery Elegance",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Fiery Elegance",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Fiery Elegance",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Fiery Elegance",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Flowers In The Hair",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Freedom",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Funky Frog in Square Shades",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Glow In The Dark Dance - Celebrate Freedom in Glow",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Hamsa – Our Shield",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Hamsa – Our Shield",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Hamsa – Our Shield",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Hamsa – Our Shield",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Hamsa – Our Shield",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Hamsa – Our Shield",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Hamsa – Our Shield",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Hamsa – Our Shield",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Hamsa – Our Shield",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Happiness",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Hard Life, Good Life",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Hard Life, Good Life",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Hard Life, Good Life",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Harmony of Koi",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Harmony Wings",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Harmony Wings",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Harmony Wings",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Harmony Wings",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Harmony Wings",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Harmony Wings",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Harmony Wings",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Harmony Wings",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Harmony Wings",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Heart of Protection",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Heart of Protection",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Heart of Protection",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Heart of Protection",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Heart of Protection",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Heart of Protection",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Heart of Protection",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Heart of Protection",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Heart of Protection",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Home Of The Heart",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Home Of The Heart",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Home Of The Heart",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Home Of The Heart",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Home Of The Heart",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Infinite Sky",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Infinity",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Infinity",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Infinity",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Infinity",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Infinity",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Infinity",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Infinity",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Infinity",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Infinity",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Infinity",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Infinity",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Infinity",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Intriguing Beauty",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Intriguing Beauty",
+   "float",
+   "32x48",
+   "stretch",
+   599.0,
+   719.0
+  ],
+  [
+   "Intriguing Beauty",
+   "float",
+   "40x60",
+   "stretch",
+   729.0,
+   879.0
+  ],
+  [
+   "Intriguing Beauty",
+   "float",
+   "40x60",
+   "black",
+   729.0,
+   879.0
+  ],
+  [
+   "Intriguing Beauty",
+   "float",
+   "40x60",
+   "white",
+   729.0,
+   879.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Jerusalem - Home of My Heart",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Light of Hope",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Light of Hope",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Light of Hope",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Light of Hope",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Light of Hope",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Light of Hope",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Light of Hope",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Light of Hope",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Light of Hope",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Lion Of Judah",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Love",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Map Of Israel - Never Again",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Me",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Me",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Me",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Me",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Me",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Me",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Me",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Me",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Me",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "My Bouquet",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "My Bouquet",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "My Bouquet",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "My Bouquet",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "My Bouquet",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "My Head Exploded",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Our Connection",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Our Connection",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Our Connection",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Our Connection",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Our Connection",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Our Home",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Our Home",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Our Home",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Our Home",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Our Home",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Peace Will Return",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Peace Will Return",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Peace Will Return",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Pineapple",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Pineapple",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Pineapple",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Pineapple",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Pineapple",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Pink Dream",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Power IN Aviation",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Powerful Dance",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Powerful Stride",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Powerful Stride",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Powerful Stride",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Powerful Stride",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Powerful Stride",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Proud Of Us",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Rabbi - Israel",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Rabbi - Israel",
+   "float",
+   "32x48",
+   "stretch",
+   599.0,
+   719.0
+  ],
+  [
+   "Rabbi - Israel",
+   "float",
+   "40x60",
+   "stretch",
+   729.0,
+   879.0
+  ],
+  [
+   "Rabbi - Israel",
+   "float",
+   "40x60",
+   "black",
+   729.0,
+   879.0
+  ],
+  [
+   "Rabbi - Israel",
+   "float",
+   "40x60",
+   "white",
+   729.0,
+   879.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Roar of Strength",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Rooted in the Heavens",
+   "emb",
+   "40x20",
+   "rolled",
+   538.0,
+   759.0
+  ],
+  [
+   "Rooted in the Heavens",
+   "emb",
+   "60x30",
+   "rolled",
+   659.0,
+   929.0
+  ],
+  [
+   "Rooted in the Heavens",
+   "emb",
+   "70x35",
+   "rolled",
+   879.0,
+   1229.0
+  ],
+  [
+   "Rooted in the Heavens",
+   "emb",
+   "80x40",
+   "rolled",
+   978.0,
+   1429.0
+  ],
+  [
+   "Silent Power",
+   "emb",
+   "40x20",
+   "rolled",
+   538.0,
+   759.0
+  ],
+  [
+   "Silent Power",
+   "emb",
+   "60x30",
+   "rolled",
+   659.0,
+   929.0
+  ],
+  [
+   "Silent Power",
+   "emb",
+   "70x35",
+   "rolled",
+   879.0,
+   1229.0
+  ],
+  [
+   "Silent Power",
+   "emb",
+   "80x40",
+   "rolled",
+   978.0,
+   1429.0
+  ],
+  [
+   "Soaring Soul",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Soaring Soul",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Soaring Soul",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Soaring Soul",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Soaring Soul",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Soaring Soul",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Soaring Soul",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Soaring Soul",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Soaring Soul",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Soft Flight",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Star Of Hope - Our Shield",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Star Of Hope - Our Shield",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Star Of Hope - Our Shield",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Strong Family",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "8x10",
+   "black",
+   89.0,
+   179.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "8x10",
+   "white",
+   89.0,
+   179.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "20x24",
+   "stretch",
+   179.0,
+   189.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "20x24",
+   "black",
+   269.0,
+   279.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "20x24",
+   "white",
+   269.0,
+   279.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "24x30",
+   "stretch",
+   199.0,
+   219.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "36x48",
+   "stretch",
+   399.0,
+   549.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "36x48",
+   "black",
+   539.0,
+   749.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "36x48",
+   "white",
+   539.0,
+   749.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Strong Together",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "The Bloom of Happiness",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Together We Will Win",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Happiness - Colorful Fruits",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Tree Of Happiness - Colorful Fruits",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Happiness - Colorful Fruits",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tree Of Happiness - Colorful Fruits",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Tree Of Happiness - Colorful Fruits",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Happiness - Midnight Serenity",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Happiness - Tranquil Purple",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree of Happiness, Pink Magic",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Happiness- Earth",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree of Heppines - Glow in The Dark",
+   "canvas",
+   "30x24",
+   "stretch",
+   199.0,
+   219.0
+  ],
+  [
+   "Tree of Heppines - Glow in The Dark",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tree of Heppines - Glow in The Dark",
+   "canvas",
+   "48x36",
+   "stretch",
+   399.0,
+   549.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "24x20",
+   "stretch",
+   179.0,
+   189.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "24x20",
+   "black",
+   269.0,
+   279.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "24x20",
+   "white",
+   269.0,
+   279.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree of Life - Blue Life",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Life - Colorful Dream",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Life - Colorful Life",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Life - Gentle Purple",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree OF Life - Turquoise Tranquility",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Tree Of Life Natural",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Tropical Color",
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "We Shall Dance Again",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "We Shall Dance Again",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "We Shall Dance Again",
+   "canvas",
+   "24x20",
+   "stretch",
+   179.0,
+   189.0
+  ],
+  [
+   "We Shall Dance Again",
+   "canvas",
+   "24x20",
+   "black",
+   269.0,
+   279.0
+  ],
+  [
+   "We Shall Dance Again",
+   "canvas",
+   "24x20",
+   "white",
+   269.0,
+   279.0
+  ],
+  [
+   "We Shall Dance Again",
+   "canvas",
+   "30x24",
+   "stretch",
+   199.0,
+   219.0
+  ],
+  [
+   "We Shall Dance Again",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "We Shall Dance Again",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "We Shall Dance Again",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "We Shall Dance Again",
+   "canvas",
+   "48x36",
+   "stretch",
+   399.0,
+   549.0
+  ],
+  [
+   "We Shall Dance Again",
+   "canvas",
+   "48x36",
+   "black",
+   539.0,
+   749.0
+  ],
+  [
+   "We Shall Dance Again",
+   "canvas",
+   "48x36",
+   "white",
+   539.0,
+   749.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Wild Butterfly",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Wild Color",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Wild Majesty",
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "Wild Majesty",
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "Wild Majesty",
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "Wild Majesty",
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "Wild Majesty",
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "Wild Majesty",
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "Wild Majesty",
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "Wild Majesty",
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "Wild Majesty",
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Wings Of Freedom",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "12x9",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "12x9",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "18x12",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "18x12",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "18x12",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "30x20",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "30x20",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "30x20",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "40x30",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "40x30",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "40x30",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "48x32",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "48x32",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "48x32",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "60x40",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "60x40",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "Wisdom Eternal",
+   "canvas",
+   "60x40",
+   "white",
+   729.0,
+   979.0
+  ]
+ ],
+ "std_changed": [
+  [
+   "canvas",
+   "9x12",
+   "black",
+   169.0,
+   179.0
+  ],
+  [
+   "canvas",
+   "9x12",
+   "white",
+   169.0,
+   179.0
+  ],
+  [
+   "canvas",
+   "12x18",
+   "stretch",
+   159.0,
+   169.0
+  ],
+  [
+   "canvas",
+   "12x18",
+   "black",
+   209.0,
+   219.0
+  ],
+  [
+   "canvas",
+   "12x18",
+   "white",
+   209.0,
+   219.0
+  ],
+  [
+   "canvas",
+   "20x30",
+   "stretch",
+   209.0,
+   219.0
+  ],
+  [
+   "canvas",
+   "20x30",
+   "black",
+   329.0,
+   339.0
+  ],
+  [
+   "canvas",
+   "20x30",
+   "white",
+   329.0,
+   339.0
+  ],
+  [
+   "canvas",
+   "30x40",
+   "stretch",
+   329.0,
+   359.0
+  ],
+  [
+   "canvas",
+   "30x40",
+   "black",
+   449.0,
+   459.0
+  ],
+  [
+   "canvas",
+   "30x40",
+   "white",
+   449.0,
+   459.0
+  ],
+  [
+   "canvas",
+   "32x48",
+   "stretch",
+   379.0,
+   499.0
+  ],
+  [
+   "canvas",
+   "32x48",
+   "black",
+   519.0,
+   699.0
+  ],
+  [
+   "canvas",
+   "32x48",
+   "white",
+   519.0,
+   699.0
+  ],
+  [
+   "canvas",
+   "40x60",
+   "stretch",
+   589.0,
+   799.0
+  ],
+  [
+   "canvas",
+   "40x60",
+   "black",
+   729.0,
+   979.0
+  ],
+  [
+   "canvas",
+   "40x60",
+   "white",
+   729.0,
+   979.0
+  ],
+  [
+   "canvas",
+   "10x10",
+   "stretch",
+   89.0,
+   99.0
+  ],
+  [
+   "canvas",
+   "10x10",
+   "black",
+   169.0,
+   189.0
+  ],
+  [
+   "canvas",
+   "10x10",
+   "white",
+   169.0,
+   189.0
+  ],
+  [
+   "canvas",
+   "16x16",
+   "stretch",
+   119.0,
+   129.0
+  ],
+  [
+   "canvas",
+   "16x16",
+   "black",
+   219.0,
+   229.0
+  ],
+  [
+   "canvas",
+   "16x16",
+   "white",
+   219.0,
+   229.0
+  ],
+  [
+   "canvas",
+   "36x36",
+   "stretch",
+   429.0,
+   499.0
+  ],
+  [
+   "canvas",
+   "36x36",
+   "black",
+   619.0,
+   729.0
+  ],
+  [
+   "canvas",
+   "36x36",
+   "white",
+   619.0,
+   729.0
+  ],
+  [
+   "canvas",
+   "20x24",
+   "stretch",
+   179.0,
+   189.0
+  ],
+  [
+   "canvas",
+   "20x24",
+   "black",
+   269.0,
+   279.0
+  ],
+  [
+   "canvas",
+   "20x24",
+   "white",
+   269.0,
+   279.0
+  ],
+  [
+   "canvas",
+   "24x30",
+   "stretch",
+   199.0,
+   219.0
+  ],
+  [
+   "canvas",
+   "36x48",
+   "stretch",
+   399.0,
+   549.0
+  ],
+  [
+   "canvas",
+   "36x48",
+   "black",
+   539.0,
+   749.0
+  ],
+  [
+   "canvas",
+   "36x48",
+   "white",
+   539.0,
+   749.0
+  ],
+  [
+   "emb",
+   "20x40",
+   "rolled",
+   538.0,
+   759.0
+  ],
+  [
+   "emb",
+   "30x60",
+   "rolled",
+   659.0,
+   929.0
+  ],
+  [
+   "emb",
+   "35x70",
+   "rolled",
+   879.0,
+   1229.0
+  ],
+  [
+   "emb",
+   "40x80",
+   "rolled",
+   978.0,
+   1429.0
+  ]
+ ],
+ "kept_missing": [
+  [
+   "Our Home",
+   "float",
+   "9x12",
+   "black",
+   43.82
+  ],
+  [
+   "Our Home",
+   "float",
+   "9x12",
+   "espresso",
+   43.82
+  ],
+  [
+   "Our Home",
+   "float",
+   "9x12",
+   "white",
+   43.82
+  ],
+  [
+   "Our Home",
+   "float",
+   "9x12",
+   "natural",
+   43.82
+  ],
+  [
+   "Our Home",
+   "float",
+   "12x18",
+   "black",
+   43.82
+  ],
+  [
+   "Our Home",
+   "float",
+   "12x18",
+   "espresso",
+   43.82
+  ],
+  [
+   "Our Home",
+   "float",
+   "12x18",
+   "white",
+   43.82
+  ],
+  [
+   "Our Home",
+   "float",
+   "12x18",
+   "natural",
+   43.82
+  ],
+  [
+   "Our Home",
+   "float",
+   "20x30",
+   "black",
+   57.37
+  ],
+  [
+   "Our Home",
+   "float",
+   "20x30",
+   "espresso",
+   57.37
+  ],
+  [
+   "Our Home",
+   "float",
+   "20x30",
+   "white",
+   57.37
+  ],
+  [
+   "Our Home",
+   "float",
+   "20x30",
+   "natural",
+   57.37
+  ],
+  [
+   "Our Home",
+   "float",
+   "30x40",
+   "black",
+   83.28
+  ],
+  [
+   "Our Home",
+   "float",
+   "30x40",
+   "espresso",
+   83.28
+  ],
+  [
+   "Our Home",
+   "float",
+   "30x40",
+   "white",
+   83.28
+  ],
+  [
+   "Our Home",
+   "float",
+   "30x40",
+   "natural",
+   83.28
+  ],
+  [
+   "Our Home",
+   "float",
+   "40x60",
+   "black",
+   157.01
+  ],
+  [
+   "Our Home",
+   "float",
+   "40x60",
+   "espresso",
+   157.01
+  ],
+  [
+   "Our Home",
+   "float",
+   "40x60",
+   "white",
+   157.01
+  ],
+  [
+   "Our Home",
+   "float",
+   "40x60",
+   "natural",
+   157.01
+  ]
+ ],
+ "not_on_site": [
+  "Abstract",
+  "After The Storm",
+  "Born To Rise",
+  "Dance of Dreams",
+  "Natural - Tree Of Life"
+ ],
+ "new_on_site": [
+  [
+   "Carnival of Feathers",
+   [
+    "canvas",
+    "emb"
+   ]
+  ],
+  [
+   "Daisy Takes Flight",
+   [
+    "canvas",
+    "emb"
+   ]
+  ],
+  [
+   "Electric Midnight Blooms",
+   [
+    "canvas",
+    "emb"
+   ]
+  ],
+  [
+   "Eye Of Protection",
+   [
+    "canvas",
+    "emb"
+   ]
+  ],
+  [
+   "Fireworks in Flight",
+   [
+    "canvas",
+    "emb"
+   ]
+  ],
+  [
+   "Freedom - Grey",
+   [
+    "canvas",
+    "emb"
+   ]
+  ],
+  [
+   "Golden Guardian Hand",
+   [
+    "canvas",
+    "emb"
+   ]
+  ],
+  [
+   "Leap Into Starlight",
+   [
+    "canvas",
+    "emb"
+   ]
+  ],
+  [
+   "Natural - Green",
+   []
+  ],
+  [
+   "Natural - Green - Tree of Life",
+   [
+    "canvas",
+    "emb"
+   ]
+  ],
+  [
+   "Pride of Midnight",
+   [
+    "canvas",
+    "emb"
+   ]
+  ],
+  [
+   "Sky Sovereign",
+   [
+    "canvas",
+    "emb"
+   ]
+  ],
+  [
+   "The Tree That Caught Fire",
+   [
+    "canvas",
+    "emb"
+   ]
+  ]
+ ],
+ "std_missing": []
+}
