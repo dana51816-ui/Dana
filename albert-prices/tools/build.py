@@ -27,6 +27,7 @@ FR={'stretch canvas':'stretch','stretch frame':'stretch','black frame':'black','
     'black':'black','white':'white','espresso':'espresso','natural':'natural'}
 def parse_size(s):
   m=re.search(r'(\d+(?:\.\d+)?)\s*[″"\'’]*\s*[x×X]\s*(\d+(?:\.\d+)?)\s*(CM|cm|″|"|\'\')?',s)
+  if not m: m=re.search(r'(\d+(?:\.\d+)?)\s*["″]\s+(\d+(?:\.\d+)?)\s*(["″])',s)  # the store writes some sizes as 55" 55"
   if not m: return None
   a,b=float(m.group(1)),float(m.group(2)); unit=m.group(3) or ''
   # sizes are kept in inches exactly as the store lists them; any centimetre size is converted
